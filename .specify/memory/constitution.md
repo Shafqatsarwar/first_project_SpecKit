@@ -1,55 +1,43 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- 
+SYNC IMPACT REPORT
+Version change: 0.0.0 → 1.0.0
+Added principles: Spec-First Development, Test-Driven Development, Constitution Governance, Prompt History Documentation, Architecture Decision Records, Template-Driven Consistency
+Added sections: Development Workflow Standards, Quality Assurance Requirements
+Templates requiring updates: ✅ plan-template.md, ✅ spec-template.md, ✅ tasks-template.md 
+Follow-up TODOs: None
+-->
+# SpecKit Project Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Spec-First Development
+Every feature starts with a complete specification document before any implementation; Specifications must define clear acceptance criteria, user scenarios, and testable requirements before development begins
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Test-Driven Development (TDD)
+All code must have failing tests written first; Tests must fail before implementation; Red-Green-Refactor cycle is mandatory for all features
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Constitution Governance
+All development must comply with project constitution principles; Any deviation must be documented with justification; Constitution violations block feature completion
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Prompt History Documentation
+Every development activity must generate a Prompt History Record (PHR); Complete conversation context must be preserved; Automatic documentation for learning and traceability
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Architecture Decision Records
+Significant architectural decisions must be documented with ADRs; Tradeoffs and alternatives must be explicitly considered; Decision rationale must be recorded for future reference
 
-### [PRINCIPLE_6_NAME]
+### Template-Driven Consistency
+All project artifacts must follow established templates; Templates ensure consistency and completeness across all features; Deviations from templates require constitution amendment
 
+## Development Workflow Standards
 
-[PRINCIPLE__DESCRIPTION]
+Feature development follows: /specify → /plan → /tasks → /implement workflow; Code reviews must verify constitution compliance; Each phase has specific completion criteria
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Quality Assurance Requirements
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Minimum 80% test coverage; Performance requirements defined per feature; Security considerations addressed for all user-facing features
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution amendments require documentation and team approval; All pull requests must verify constitution compliance; Complexity must be justified with simpler alternatives considered
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-10-05 | **Last Amended**: 2025-10-05
